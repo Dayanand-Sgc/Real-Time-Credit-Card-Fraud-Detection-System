@@ -1,0 +1,6 @@
+{
+  "name": "FraudGuard ML — Credit Card Fraud Detection Workbench",
+  "description": "Interactive real-time credit card fraud detection workbench featuring in-browser machine learning classification, Isolation Forest anomaly detection, configurable risk scoring, and a complete downloadable Python & Streamlit academic project blueprint.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
